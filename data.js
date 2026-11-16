@@ -6,75 +6,77 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "986 590 866",
     whatsappDestino: "",
     titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 10 al sábado 14 de noviembre",
+    rangoFechas: "Semana del martes 17 al sábado 21 de noviembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 10 de noviembre",
-            imagenes: ["img/10.jpg"],
-            copy: `🔑 ¿VAS A ALQUILAR? ¡NO ENTREGUES LAS LLAVES SIN ESTO!
+            diaSemana: "Martes 17 de noviembre",
+            imagenes: ["img/17.jpg"],
+            copy: `🏡 Lo inmobiliario, explicado de forma sencilla.
 
-Antes de entregar tu propiedad, prepara un inventario detallado de su estado.
+Comprar, vender o alquilar implica más que elegir una propiedad.
+📋 Documentos, trámites y decisiones importantes forman parte del proceso.
+✨ Mi objetivo es resolver tus dudas y brindarte información clara en cada paso.
 
-📸 Toma fotografías de los ambientes, muebles y equipos.
-🔍 Registra instalaciones, medidores y cualquier desperfecto existente.
-📝 Deja constancia por escrito y asegúrate de que ambas partes estén de acuerdo.
-🏡 Un inventario bien hecho evita malentendidos y protege tanto al propietario como al inquilino.`
+¡Menos complicaciones, más confianza y mejores decisiones!`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 12 de noviembre",
-            imagenes: ["img/12.jpg"],
-            copy: `📍 ¿Buscas un terreno con buena ubicación y proyección en Manchay?
+            diaSemana: "Jueves 19 de noviembre",
+            imagenes: ["img/19.jpg"],
+            copy: `🏡 ¡TERRENO COMERCIAL EN CIENEGUILLA!
 
-Te mostramos cómo llegar a este terreno urbano de 251 m², ubicado en Av. Los Naranjos, a solo 4 cuadras del futuro Hospital Papa Francisco II.
+💰 Venta: US$ 225,000
 
-✅ Doble esquina
-✅ Todos los servicios básicos
-✅ Zona urbana consolidada
-✅ Ideal para vivienda o proyecto de inversión
-💰 Precio: USD 75,000
+Invierte en una ubicación estratégica, con alto movimiento comercial y potencial de valorización.
 
-Acompáñanos en el recorrido y conoce lo cerca que está de una de las zonas con mayor proyección de Manchay.
+📍 Av. Principal de Cieneguilla – Curva
+📐 120 m² de terreno
+🚗 Alto flujo vehicular y peatonal
+🏪 Cerca de bancos, restaurantes, farmacias y comercios.
+📄 Constancia de posesión y documentación al día. Zona sin títulos de propiedad.
+✨ Ideal para desarrollar un proyecto comercial o de vivienda, sujeto a las autorizaciones correspondientes.
+
+📲 ¡Contáctame para más información!
 
 `
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Viernes 13 de noviembre",
-            imagenes: ["img/13.jpg"],
-            copy: `🏢 ¿ESTRENAS DEPA? ¡CONOCE LAS REGLAS DEL EDIFICIO!
+            diaSemana: "Viernes 20 de noviembre",
+            imagenes: ["img/20.jpg"],
+            copy: `🏡 ¿PUEDES VENDER UNA PROPIEDAD HIPOTECADA?
 
-Comprar un departamento también significa formar parte de una comunidad.
+¡Sí es posible! Tener una hipoteca no significa que debas esperar a terminar de pagarla.
 
-🔑 Antes de mudarte, revisa:
+📋 Conoce tu deuda pendiente.
+🏦 Coordina la cancelación con el banco.
+🔑 Gestiona el levantamiento de la hipoteca.
 
-✅ Horarios permitidos para mudanzas.
-✅ Uso de áreas comunes.
-✅ Cuotas de mantenimiento.
-✅ Normas de convivencia y restricciones.
-
-💡 TIP: Solicita el reglamento interno y conoce los acuerdos de la junta de propietarios.`
+✨ Con una buena asesoría y planificación, puedes vender tu propiedad de forma segura.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Sábado 14 de noviembre",
-            imagenes: ["img/14.jpg"],
-            copy: `✨ NUEVO INGRESO EN ASIA
+            diaSemana: "Sábado 21 de noviembre",
+            imagenes: ["img/21.jpg"],
+            copy: `🏡 ¡TERRENO EN VENTA EN CIENEGUILLA!
 
-Una casa para disfrutar el mar, la tranquilidad y esos días que quisieras que no terminen.
+💰 Precio: US$ 430,000
 
-🏡 220 m²
-📍 Condominio Las Terrazas – Balneario Asia
-🌊 Excelente ubicación para disfrutar la temporada o todo el año
-💰 S/ 350,000
+Excelente oportunidad de inversión en una zona comercial consolidada, cerca de la avenida principal y diversos negocios.
 
-Tu próxima casa de playa puede estar aquí.
+📍 Av. Bolívar – Tambo Viejo, Cieneguilla
+📐 951.10 m² de terreno
+📏 Frente de 25.70 m
+🏗️ Altura permitida: 5 pisos + azotea
+💧 Agua, desagüe y electricidad
+🚗 Pistas y veredas completas
+✨ A solo 3 cuadras del mercado de Cieneguilla.
 
-📲 Escríbenos para más información o para coordinar una visita. 
+📲 ¡Contáctame y conoce el potencial de este terreno! 
 `
         }
     ]
