@@ -5,101 +5,81 @@ const CONFIG_SEMANAL = {
     firmaPublicaciones: "Contáctanos para mas información",
     whatsappPublicaciones: "986 590 866",
     whatsappDestino: "",
-    titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 24 al sábado 28 de noviembre",
+    titulo: "Calendario Diciembre 2026",
+    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 24 de noviembre",
-            imagenes: ["img/24.jpg"],
-            copy: `🏡💰 ¿Qué es la alcabala y quién debe pagarla al comprar una propiedad?
+            diaSemana: "Martes 1 de diciembre",
+            imagenes: ["img/1.jpg"],
+            copy: `🏡⚖️ ¿Uno de los copropietarios quiere vender, pero los demás no?
 
-📋 Es un impuesto municipal que grava la transferencia de inmuebles y cuyo pago corresponde al comprador.
+🤝 Cuando una propiedad tiene varios dueños, no siempre todos tienen los mismos planes.
 
-🔎 ¿Cuánto se paga?
+🔎 Antes de tomar una decisión, es importante:
 
-✅ Tasa del 3% sobre la base imponible.
-✅ Las primeras 10 UIT (S/ 55,000 en 2026) no están afectas.
-✅ Existen excepciones, como la primera venta de una constructora, salvo por el valor del terreno.
+✅ Verificar la titularidad del inmueble.
+✅ Conocer los derechos de cada copropietario.
+✅ Evaluar las alternativas legales disponibles.
+✅ Formalizar correctamente los acuerdos.
 
-💡 ¡Comprar una propiedad implica mucho más que conocer su precio!
-
-🤝 Considerar los impuestos y gastos adicionales te ayudará a planificar mejor tu inversión. 🔑`
+💡 ¡Una propiedad compartida también necesita decisiones claras!`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 26 de noviembre",
-            imagenes: ["img/26.jpg"],
-            copy: `🏗️ ¡TERRENO COMERCIAL EN VENTA EN CIENEGUILLA!
+            diaSemana: "Jueves 3 de diciembre",
+            imagenes: ["img/3.jpg"],
+            copy: `🌳 ¡TERRENO URBANO EN VENTA EN CIENEGUILLA!
 
-📍 Av. Bolívar, frente al parque y cerca del mercado principal.
+📍 A media cuadra de la Plaza de Armas.
+💰 USD 115,000 | 📐 270 m²
 
-💰 USD 650,000 | 900 m²
-
-✨ Características:
-✅ 29 m de frente.
-✅ Parámetros para 5 pisos + terraza.
+✅ 10.10 metros de frente.
+✅ 90 m² de área construida.
+✅ Amplio patio y cochera.
+✅ Pasaje privado con acceso controlado.
 ✅ Servicios básicos completos.
-✅ Título inscrito en Registros Públicos.
-✅ Documentación al día.
-✅ Incluye planos para locales comerciales y vivienda.
+✅ Documentación en regla.
 
-📈 ¡Excelente ubicación para desarrollar tu próximo proyecto comercial o residencial!
+🏗️ Parámetros urbanísticos para 5 pisos más terraza.
 
 `
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 27 de noviembre",
-            imagenes: ["img/27.jpg"],
-            copy: `🏗️ ¡TERRENOS EN VENTA EN CIENEGUILLA!
+            diaSemana: "Viernes 4 de diciembre",
+            imagenes: ["img/4.jpg"],
+            copy: `🌳 ¡TERRENO COMERCIAL EN VENTA EN CIENEGUILLA!
 
-📍 A media cuadra del Policlínico de Cieneguilla, en una zona con potencial comercial.
+📍 Av. Nueva Toledo, 3.ª etapa, frente al colegio Víctor Raúl Haya de la Torre.
 
-💰 Dos oportunidades de inversión:
+💰 USD 475,000 | 📐 1,384.50 m²
 
-✅ 90 m² | USD 80,000
-📐 Doble esquina, frente de 4.63 m.
+✅ Frente a avenida principal.
+✅ Excelente conectividad y fácil acceso.
+✅ Cerca de restaurantes y centros recreativos.
+✅ Zona con potencial de valorización.
 
-✅ 184.50 m² | USD 120,000
-📐 Frente de 9.50 m.
+🏗️ Ideal para proyectos comerciales, turísticos o residenciales, según zonificación.
 
-✨ Beneficios:
-✔️ Parámetros para 5 pisos + terraza.
-✔️ Título de propiedad y documentos en regla.
-✔️ Ideales para consultorios, negocios o viviendas.
-
-📈 ¡Invierte en una ubicación estratégica con potencial de valorización!`
+✨ ¡Una ubicación estratégica para tu próxima gran inversión!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 28 de noviembre",
-            imagenes: ["img/28.jpg"],
-            copy: `🏙️ ¿Cuáles fueron los distritos más buscados para comprar departamento en Lima durante el 2026?
+            diaSemana: "Sábado 5 de diciembre",
+            imagenes: ["img/5.jpg"],
+            copy: `🌳 ¿Piensas comprar un terreno en Lima?
 
-¡El año está llegando a su fin y el mercado inmobiliario nos deja datos interesantes!
+Antes de invertir, verifica estos puntos:
 
-Según el registro de favoritos de la plataforma DepaMatch, estos fueron los distritos que destacaron por el interés de sus compradores en el periodo analizado:
-
-📍 Miraflores: 94 favoritos
-📍 San Miguel: 66
-📍 Jesús María: 51
-📍 Cercado de Lima: 49
-📍 San Isidro: 48
-📍 Surquillo: 41
-📍 Pueblo Libre: 34
-📍 La Victoria: 31
-
-¿Qué tienen en común estos distritos? Cada uno ofrece características diferentes en ubicación, conectividad, servicios y alternativas de vivienda.
-
-Este ranking nos permite conocer dónde se concentra el interés de los usuarios, aunque ser uno de los distritos más buscados no significa necesariamente que sea la mejor opción para todos.
-
-Al momento de comprar, la ubicación ideal es la que responde a tus necesidades, presupuesto y objetivos.
-
-¿En cuál de estos distritos te gustaría vivir? 
+✅ Inscripción y titularidad en SUNARP.
+✅ Zonificación y parámetros urbanísticos.
+✅ Disponibilidad de agua, luz y desagüe.
+✅ Accesibilidad y vías de ingreso.
+✅ Ausencia de cargas y gravámenes. 
 `
         }
     ]
