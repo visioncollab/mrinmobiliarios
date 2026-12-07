@@ -6,80 +6,75 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "986 590 866",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
+    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 1 de diciembre",
-            imagenes: ["img/1.jpg"],
-            copy: `🏡⚖️ ¿Uno de los copropietarios quiere vender, pero los demás no?
-
-🤝 Cuando una propiedad tiene varios dueños, no siempre todos tienen los mismos planes.
-
-🔎 Antes de tomar una decisión, es importante:
-
-✅ Verificar la titularidad del inmueble.
-✅ Conocer los derechos de cada copropietario.
-✅ Evaluar las alternativas legales disponibles.
-✅ Formalizar correctamente los acuerdos.
-
-💡 ¡Una propiedad compartida también necesita decisiones claras!`
+            diaSemana: "Martes 8 de diciembre",
+            imagenes: ["img/8.jpg"],
+            copy: `🌷🙏 Bajo el manto de la Inmaculada Concepción, que nunca falten la unión, la tranquilidad y el amor en nuestros hogares. 💙`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 3 de diciembre",
-            imagenes: ["img/3.jpg"],
-            copy: `🌳 ¡TERRENO URBANO EN VENTA EN CIENEGUILLA!
+            diaSemana: "Jueves 10 de diciembre",
+            imagenes: ["img/10.jpg"],
+            copy: `🌊 CASA DE PLAYA EN VENTA | ASIA
 
-📍 A media cuadra de la Plaza de Armas.
-💰 USD 115,000 | 📐 270 m²
+📍 Condominio Las Terrazas.
 
-✅ 10.10 metros de frente.
-✅ 90 m² de área construida.
-✅ Amplio patio y cochera.
-✅ Pasaje privado con acceso controlado.
-✅ Servicios básicos completos.
-✅ Documentación en regla.
+Disfruta de una exclusiva residencia frente al mar, con amplios espacios y excelente iluminación natural.
 
-🏗️ Parámetros urbanísticos para 5 pisos más terraza.
+📐 220 m² de área.
+🏡 209.60 m² de área construida.
+🛏️ 4 dormitorios.
+🛁 3 baños.
+🚘 4 cocheras.
+
+☀️ ¡Disfruta del verano en tu propia casa de playa!
+
+📩 Contáctame y agenda tu visita.
 
 `
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 4 de diciembre",
-            imagenes: ["img/4.jpg"],
-            copy: `🌳 ¡TERRENO COMERCIAL EN VENTA EN CIENEGUILLA!
+            diaSemana: "Viernes 11 de diciembre",
+            imagenes: ["img/11.jpg"],
+            copy: `🏗️ TERRENO COMERCIAL EN VENTA | CIENEGUILLA
 
-📍 Av. Nueva Toledo, 3.ª etapa, frente al colegio Víctor Raúl Haya de la Torre.
+📍 Boulevard de Cieneguilla, a pasos de la Plaza de Armas.
 
-💰 USD 475,000 | 📐 1,384.50 m²
+📐 Área total: 1,000 m².
+▪️ Frente: 20 metros.
+▪️ Fondo: 50 metros.
+▪️ Parámetros: 5 pisos + azotea.
+▪️ Servicios básicos y documentación en regla.
 
-✅ Frente a avenida principal.
-✅ Excelente conectividad y fácil acceso.
-✅ Cerca de restaurantes y centros recreativos.
-✅ Zona con potencial de valorización.
+✨ Ideal para proyectos comerciales, residenciales o desarrollos inmobiliarios.
 
-🏗️ Ideal para proyectos comerciales, turísticos o residenciales, según zonificación.
+💰 Precio de venta: USD 465,000.
 
-✨ ¡Una ubicación estratégica para tu próxima gran inversión!`
+📩 ¡Agenda tu visita y descubre su potencial!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 5 de diciembre",
-            imagenes: ["img/5.jpg"],
-            copy: `🌳 ¿Piensas comprar un terreno en Lima?
+            diaSemana: "Sábado 12 de diciembre",
+            imagenes: ["img/12.jpg"],
+            copy: `💡 TIP INMOBILIARIO | NO TODA REMODELACIÓN AUMENTA EL VALOR DE TU PROPIEDAD
 
-Antes de invertir, verifica estos puntos:
+Si planeas vender tu inmueble, evita invertir en remodelaciones costosas que podrían no recuperarse con la venta.
 
-✅ Inscripción y titularidad en SUNARP.
-✅ Zonificación y parámetros urbanísticos.
-✅ Disponibilidad de agua, luz y desagüe.
-✅ Accesibilidad y vías de ingreso.
-✅ Ausencia de cargas y gravámenes. 
+Prioriza las mejoras que generan una buena impresión:
+
+✅ Pintura y acabados.
+✅ Iluminación de los ambientes.
+✅ Reparación de instalaciones.
+✅ Mantenimiento de baños y cocina.
+
+🏡 Antes de remodelar, evalúa qué mejoras realmente aportan valor comercial a tu propiedad.
 `
         }
     ]
